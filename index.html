@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerUp | Elevate Your Coding & Job Search Journey</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="logo-icon">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                    </svg>
+                    <span>CareerUp</span>
+                </div>
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-dark">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light" style="display: none;">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#dashboard" class="nav-link active" id="nav-dashboard">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#jobs" class="nav-link" id="nav-jobs">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                    <span>Job Portal</span>
+                </a>
+                <a href="#tracker" class="nav-link" id="nav-tracker">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                    <span>Job Tracker</span>
+                </a>
+                <a href="#prep" class="nav-link" id="nav-prep">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                    <span>Prep Hub</span>
+                </a>
+                <a href="#dsa" class="nav-link" id="nav-dsa">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                    <span>DSA Sheets</span>
+                </a>
+                <a href="#companies" class="nav-link" id="nav-companies">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    <span>Company Guides</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">JS</div>
+                    <div class="user-info">
+                        <span class="user-name">Swapnil</span>
+                        <span class="user-status">Aspiring Developer</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top bar -->
+            <header class="top-bar">
+                <div class="header-search">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" class="search-icon"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <input type="text" id="global-search" placeholder="Search jobs, DSA topics, company patterns...">
+                </div>
+                <div class="header-actions">
+                    <div class="badge-accent">Level 5 Prep</div>
+                </div>
+            </header>
+
+            <!-- Container for SPA view templates -->
+            <div id="view-container" class="view-container">
+                <!-- Dashboard View -->
+                <section id="dashboard-view" class="view-section active">
+                    <!-- Dynamic rendering by dashboard.js -->
+                </section>
+
+                <!-- Job Portal View -->
+                <section id="jobs-view" class="view-section">
+                    <!-- Dynamic rendering by jobs.js -->
+                </section>
+
+                <!-- Job Application Tracker View -->
+                <section id="tracker-view" class="view-section">
+                    <!-- Dynamic rendering by jobs.js -->
+                </section>
+
+                <!-- Prep Hub View -->
+                <section id="prep-view" class="view-section">
+                    <!-- Dynamic rendering by prep.js -->
+                </section>
+
+                <!-- DSA Sheets View -->
+                <section id="dsa-view" class="view-section">
+                    <!-- Dynamic rendering by dsa.js -->
+                </section>
+
+                <!-- Company Guides View -->
+                <section id="companies-view" class="view-section">
+                    <!-- Dynamic rendering by companies.js -->
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modals -->
+    <!-- Apply Modal -->
+    <div id="apply-modal" class="modal">
+        <div class="modal-content glassmorphism">
+            <span class="close-btn" id="close-apply-modal">&times;</span>
+            <h2 id="apply-modal-title">Apply for Job</h2>
+            <form id="apply-job-form">
+                <input type="hidden" id="apply-job-id">
+                <div class="form-group">
+                    <label for="apply-name">Full Name</label>
+                    <input type="text" id="apply-name" value="Swapnil" required>
+                </div>
+                <div class="form-group">
+                    <label for="apply-email">Email Address</label>
+                    <input type="email" id="apply-email" value="swapnil@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="apply-resume">Resume (Text Resume Analyzer or File Upload)</label>
+                    <div class="file-upload-zone" id="resume-upload-zone">
+                        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"></path></svg>
+                        <span>Click or Drag & Drop Resume here</span>
+                        <input type="file" id="apply-resume-file" style="display: none;">
+                    </div>
+                    <div id="selected-file-info" style="display: none; margin-top: 10px; font-weight: 600;"></div>
+                </div>
+                <button type="submit" class="btn btn-primary w-full">Submit Application</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Script Loading -->
+    <script src="js/data.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/jobs.js"></script>
+    <script src="js/prep.js"></script>
+    <script src="js/dsa.js"></script>
+    <script src="js/companies.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
